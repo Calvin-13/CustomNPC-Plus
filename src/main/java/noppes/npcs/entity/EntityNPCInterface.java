@@ -174,6 +174,8 @@ import java.util.HashMap;
 import java.util.Iterator;
 import java.util.List;
 
+import micdoodle8.mods.galacticraft.api.entity.IEntityBreathable;
+
 public abstract class EntityNPCInterface extends EntityCreature implements IEntityAdditionalSpawnData, ICommandSender, IRangedAttackMob, IBossDisplayData {
     public ICustomNpc wrappedNPC;
 
@@ -232,6 +234,12 @@ public abstract class EntityNPCInterface extends EntityCreature implements IEnti
 
     public FlyingMoveHelper flyMoveHelper = new FlyingMoveHelper(this);
     public PathNavigate flyNavigator = new PathNavigateFlying(this, worldObj);
+
+    @Override
+    public boolean canBreath()
+    {
+        return true;
+    }
 
     public EntityNPCInterface(World world) {
         super(world);
