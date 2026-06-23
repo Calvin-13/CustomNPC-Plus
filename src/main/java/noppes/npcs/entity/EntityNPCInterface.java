@@ -176,7 +176,7 @@ import java.util.List;
 
 import micdoodle8.mods.galacticraft.api.entity.IEntityBreathable;
 
-public abstract class EntityNPCInterface extends EntityCreature implements IEntityAdditionalSpawnData, ICommandSender, IRangedAttackMob, IBossDisplayData {
+public abstract class EntityNPCInterface extends EntityCreature implements IEntityAdditionalSpawnData, ICommandSender, IRangedAttackMob, IBossDisplayData, IEntityBreathable {
     public ICustomNpc wrappedNPC;
 
     public static final GameProfileAlt chateventProfile = new GameProfileAlt();
